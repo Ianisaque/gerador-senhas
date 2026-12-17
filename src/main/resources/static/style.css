@@ -1,0 +1,51 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+h1 { text-align: center; font-size: 1.4rem; margin-top: 0; color: #1e3c72;}
+label { display: block; margin-top: 1rem; font-size: 0.95rem;}
+input[type="range"] { width: 100%; margin-top: 8px; cursor: pointer;}
+.opcoes { margin-top: 1rem; background: #f0f4f8; padding: 10px; border-radius: 8px;}
+.opcoes p { margin: 0 0 10px 0; font-weight: bold; font-size: 0.9rem;}
+.opcoes label { display: inline-block; margin-top: 5px; cursor: pointer; width: 48%;}
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background: #2a5298;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { background: #1e3c72; }
+.resultado {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #eef2f7;
+  border: 2px dashed #b0c4de;
+  border-radius: 8px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.2rem;
+  font-weight: bold;
+  word-break: break-all;
+  text-align: center;
+  min-height: 1.5rem;
+  color: #1e3c72;
+}
